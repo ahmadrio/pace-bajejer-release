@@ -22,7 +22,7 @@ macOS 14 atau lebih baru, Apple Silicon atau Intel.
 
 ## Pasang
 
-1. Unduh DMG dari [Releases](https://github.com/ahmadrio/Deretan/releases/latest), buka, lalu tarik Deretan ke folder Applications.
+1. Unduh DMG dari [Releases](https://github.com/ahmadrio/deretan/releases/latest), buka, lalu tarik Deretan ke folder Applications.
 2. Buka Deretan. macOS akan menolak, karena aplikasi ini belum dinotarisasi Apple. Tutup pesannya.
 3. Buka System Settings, Privacy & Security. Gulir ke bagian Security, lalu klik **Open Anyway** di samping Deretan.
 4. Klik **Open**, lalu masukkan kata sandi Mac kalau diminta.

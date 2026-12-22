@@ -22,7 +22,7 @@ macOS 14 or later, Apple Silicon or Intel.
 
 ## Install
 
-1. Download the DMG from [Releases](https://github.com/ahmadrio/Deretan/releases/latest), open it, and drag Deretan to the Applications folder.
+1. Download the DMG from [Releases](https://github.com/ahmadrio/deretan/releases/latest), open it, and drag Deretan to the Applications folder.
 2. Open Deretan. macOS will block it because Apple has not notarized this app. Close the message.
 3. Open System Settings, Privacy & Security. Scroll to Security, then click **Open Anyway** next to Deretan.
 4. Click **Open**, and enter your Mac password if asked.
