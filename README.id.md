@@ -25,10 +25,10 @@ macOS 14 atau lebih baru, Apple Silicon atau Intel.
 1. Unduh DMG dari [Releases](https://github.com/ahmadrio/deretan/releases/latest), buka, lalu tarik Deretan ke folder Applications.
 2. Buka Deretan. macOS akan menolak, karena aplikasi ini belum dinotarisasi Apple. Tutup pesannya.
 3. Buka System Settings, Privacy & Security. Gulir ke bagian Security, lalu klik **Open Anyway** di samping Deretan.
-4. Klik **Open**, lalu masukkan kata sandi Mac kalau diminta.
+4. Klik **Open Anyway** sekali lagi, lalu masukkan kata sandi Mac kalau diminta.
 5. Ikuti petunjuk Deretan untuk memberi izin mengatur jendela. Tanpa izin ini, Deretan tidak bisa memindahkan jendela.
 
-Langkah 2 sampai 4 hanya sekali.
+Langkah 2 sampai 4 hanya sekali. Panduan dengan gambar: [www.ahmadrio.my.id/install-mac](https://www.ahmadrio.my.id/install-mac).
 
 ## Shortcut utama
 

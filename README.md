@@ -25,10 +25,10 @@ macOS 14 or later, Apple Silicon or Intel.
 1. Download the DMG from [Releases](https://github.com/ahmadrio/deretan/releases/latest), open it, and drag Deretan to the Applications folder.
 2. Open Deretan. macOS will block it because Apple has not notarized this app. Close the message.
 3. Open System Settings, Privacy & Security. Scroll to Security, then click **Open Anyway** next to Deretan.
-4. Click **Open**, and enter your Mac password if asked.
+4. Click **Open Anyway** again, and enter your Mac password if asked.
 5. Follow Deretan's instructions to allow it to control windows. Without this permission, Deretan cannot move windows.
 
-You only do steps 2 to 4 once.
+You only do steps 2 to 4 once. A guide with screenshots, in Indonesian: [www.ahmadrio.my.id/install-mac](https://www.ahmadrio.my.id/install-mac).
 
 ## Main shortcuts
 
