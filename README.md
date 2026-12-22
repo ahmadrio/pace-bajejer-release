@@ -1,0 +1,89 @@
+# Deretan
+
+![Deretan: all your Mac windows, in one horizontal strip](docs/gambar/social-preview.png)
+
+[Bahasa Indonesia](README.id.md)
+
+Deretan lines up all your Mac windows in one horizontal strip. Press a shortcut to move to the next window, and the strip slides along with you. It is free.
+
+## What it does
+
+- **Strip:** set the width of each column, stack up to three windows, or turn them into tabs.
+- **Three modes:** free, focus (the active window stays centered), and by screen.
+- **Window search:** type an app name or window title. It can replace ⌘Tab.
+- **Arrangements:** save a layout and reopen it with one click.
+- **Displays and desktops:** each display and each desktop has its own strip.
+- **Appearance:** a frame around the active window, dimmed or blurred background windows, and a plain background for screen sharing.
+- **Automation:** `deretan://` links, a Terminal command, and Raycast scripts.
+
+## Requirements
+
+macOS 14 or later, Apple Silicon or Intel.
+
+## Install
+
+1. Download the DMG from [Releases](https://github.com/ahmadrio/Deretan/releases/latest), open it, and drag Deretan to the Applications folder.
+2. Open Deretan. macOS will block it because Apple has not notarized this app. Close the message.
+3. Open System Settings, Privacy & Security. Scroll to Security, then click **Open Anyway** next to Deretan.
+4. Click **Open**, and enter your Mac password if asked.
+5. Follow Deretan's instructions to allow it to control windows. Without this permission, Deretan cannot move windows.
+
+You only do steps 2 to 4 once.
+
+## Main shortcuts
+
+| Shortcut | Action |
+|---|---|
+| ⌃⌥← and ⌃⌥→ | Move to the window on the left or right |
+| ⌃⌥1 to ⌃⌥9 | Jump to a window |
+| ⌃⌥⇧← and ⌃⌥⇧→ | Move the column |
+| ⌃⌥R | Cycle width |
+| ⌃⌥F | Full width |
+| ⌃⌥] and ⌃⌥[ | Stack onto the left or right column |
+| ⌃⌥T | Float, or return to the strip |
+| ⌃⌥P | Pause, and return every window to its original position |
+
+You can change every shortcut in Settings.
+
+**If a window seems lost,** press ⌃⌥P. If Deretan was force quit, open it again. It restores the original window positions before arranging the strip.
+
+## Links, Terminal, and Raycast
+
+`deretan://` links can only arrange windows. They cannot close windows or quit apps, and opening an arrangement always asks you first.
+
+```text
+deretan://next
+deretan://width/50
+deretan://mode/focus
+```
+
+For Terminal, open Settings, General, and copy the install command. Then:
+
+```sh
+deretan help
+deretan width 50
+deretan arrangement "Work"
+deretan raycast ~/raycast-deretan
+```
+
+The last command creates scripts for Raycast. Add the folder in Raycast under Settings, Extensions, Script Commands.
+
+## Privacy
+
+- Deretan does not send usage data, app names, or window titles.
+- Its only internet connection is an update check to GitHub, once a day. You can turn it off in Settings, General.
+- Statistics are weekly counts kept on your Mac. You can turn them off and delete them.
+- Window previews stay in memory, and only work after you allow Screen Recording.
+
+## Uninstall
+
+1. Choose Quit Deretan in the menu bar so windows return to their original positions.
+2. Delete Deretan from the Applications folder.
+3. If you installed the Terminal command, remove it with `sudo rm /usr/local/bin/deretan`.
+4. To remove its settings, delete the folder `~/Library/Application Support/Deretan`.
+
+## License
+
+Deretan is free to use and share, for personal and commercial work. See [LICENSE](LICENSE).
+
+Deretan uses [Sparkle](https://sparkle-project.org) for updates.
