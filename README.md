@@ -75,7 +75,7 @@ The last command creates scripts for Raycast. Add the folder in Raycast under Se
 - PACE Bajejer does not send usage data, app names, or window titles.
 - Its only internet connection is an update check to GitHub, once a day. You can turn it off in Settings, General.
 - Statistics are weekly counts kept on your Mac. You can turn them off and delete them.
-- Window previews stay in memory, and only work after you allow Screen Recording.
+- Window previews and the pictures used by Smooth motion stay in memory, and only work after you allow Screen Recording.
 
 ## Uninstall
 

@@ -75,7 +75,7 @@ Perintah terakhir membuat skrip untuk Raycast. Tambahkan foldernya di Raycast, S
 - PACE Bajejer tidak mengirim data pemakaian, nama aplikasi, atau judul jendela.
 - Satu-satunya koneksi internet adalah cek update ke GitHub, sekali sehari. Bisa dimatikan di Pengaturan, Umum.
 - Statistik hanya berupa hitungan per minggu di Mac Anda. Bisa dimatikan dan dihapus.
-- Pratinjau jendela hanya disimpan di memori, dan baru aktif setelah Anda mengizinkan Perekaman Layar.
+- Pratinjau jendela dan gambar untuk Gerakan halus hanya disimpan di memori, dan baru aktif setelah Anda mengizinkan Perekaman Layar.
 
 ## Copot
 
