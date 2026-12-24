@@ -9,7 +9,7 @@ PACE Bajejer lines up all your Mac windows in one horizontal strip. Press a shor
 ## What it does
 
 - **Strip:** set the width of each column, stack up to three windows, or turn them into tabs.
-- **Three modes:** free, focus (the active window stays centered), and by screen.
+- **Three modes:** free, focus (the active window stays centered, at a width you choose), and by screen.
 - **Window search:** type an app name or window title. It can replace ⌘Tab.
 - **Arrangements:** save a layout and reopen it with one click.
 - **Displays and desktops:** each display and each desktop has its own strip.
@@ -83,6 +83,10 @@ The last command creates scripts for Raycast. Add the folder in Raycast under Se
 2. Delete PACE Bajejer from the Applications folder.
 3. If you installed the Terminal command, remove it with `sudo rm /usr/local/bin/bajejer`.
 4. To remove its settings, delete the folder `~/Library/Application Support/Deretan`.
+
+## Support
+
+PACE Bajejer is free. If it helps you, you can support its development through [Saweria](https://saweria.co/pacedev). Donations are optional and do not unlock extra features.
 
 ## License
 

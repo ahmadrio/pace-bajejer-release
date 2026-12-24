@@ -9,7 +9,7 @@ PACE Bajejer menjajarkan semua jendela Mac Anda dalam satu strip mendatar. Tekan
 ## Yang bisa dilakukan
 
 - **Strip:** atur lebar tiap kolom, tumpuk sampai tiga jendela, atau jadikan tab.
-- **Tiga mode:** bebas, fokus (jendela aktif selalu di tengah), dan per layar.
+- **Tiga mode:** bebas, fokus (jendela aktif selalu di tengah, dengan lebar pilihan Anda), dan per layar.
 - **Cari jendela:** ketik nama aplikasi atau judul jendela. Bisa menggantikan ⌘Tab.
 - **Susunan:** simpan tata letak, lalu buka lagi dengan satu klik.
 - **Monitor dan desktop:** tiap monitor dan tiap desktop punya strip sendiri.
@@ -83,6 +83,10 @@ Perintah terakhir membuat skrip untuk Raycast. Tambahkan foldernya di Raycast, S
 2. Hapus PACE Bajejer dari folder Applications.
 3. Kalau perintah Terminal pernah dipasang, hapus dengan `sudo rm /usr/local/bin/bajejer`.
 4. Untuk menghapus setelannya, hapus folder `~/Library/Application Support/Deretan`.
+
+## Dukungan
+
+PACE Bajejer gratis. Kalau aplikasi ini membantu Anda, Anda bisa mendukung pengembangannya lewat [Saweria](https://saweria.co/pacedev). Donasi bersifat sukarela dan tidak membuka fitur tambahan.
 
 ## Lisensi
 
