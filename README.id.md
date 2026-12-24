@@ -18,7 +18,7 @@ PACE Bajejer menjajarkan semua jendela Mac Anda dalam satu strip mendatar. Tekan
 
 ## Yang dibutuhkan
 
-macOS 26 atau lebih baru, Apple Silicon atau Intel. Di macOS 14 atau 15, pakai [versi 1.1.0](https://github.com/ahmadrio/pace-bajejer-release/releases/tag/v1.1.0).
+macOS 26 atau lebih baru, Apple Silicon atau Intel.
 
 ## Pasang
 

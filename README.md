@@ -18,7 +18,7 @@ PACE Bajejer lines up all your Mac windows in one horizontal strip. Press a shor
 
 ## Requirements
 
-macOS 26 or later, Apple Silicon or Intel. On macOS 14 or 15, use [version 1.1.0](https://github.com/ahmadrio/pace-bajejer-release/releases/tag/v1.1.0).
+macOS 26 or later, Apple Silicon or Intel.
 
 ## Install
 
