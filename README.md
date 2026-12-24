@@ -18,7 +18,7 @@ PACE Bajejer lines up all your Mac windows in one horizontal strip. Press a shor
 
 ## Requirements
 
-macOS 14 or later, Apple Silicon or Intel.
+macOS 26 or later, Apple Silicon or Intel. On macOS 14 or 15, use [version 1.1.0](https://github.com/ahmadrio/pace-bajejer-release/releases/tag/v1.1.0).
 
 ## Install
 
@@ -44,6 +44,8 @@ You only do steps 2 to 4 once. A guide with screenshots, in Indonesian: [www.ahm
 | ⌃⌥P | Pause, and return every window to its original position |
 
 You can change every shortcut in Settings.
+
+**Trackpad:** swipe the strip with five fingers, or hold ⌃⌥ and swipe with two. While the strip is active, five-finger gestures are not passed on to macOS. You can turn this off in Settings, Navigation.
 
 **If a window seems lost,** press ⌃⌥P. If PACE Bajejer was force quit, open it again. It restores the original window positions before arranging the strip.
 

@@ -18,13 +18,13 @@ PACE Bajejer menjajarkan semua jendela Mac Anda dalam satu strip mendatar. Tekan
 
 ## Yang dibutuhkan
 
-macOS 14 atau lebih baru, Apple Silicon atau Intel.
+macOS 26 atau lebih baru, Apple Silicon atau Intel. Di macOS 14 atau 15, pakai [versi 1.1.0](https://github.com/ahmadrio/pace-bajejer-release/releases/tag/v1.1.0).
 
 ## Pasang
 
 1. Unduh DMG dari [Releases](https://github.com/ahmadrio/pace-bajejer-release/releases/latest), buka, lalu tarik PACE Bajejer ke folder Applications.
 2. Buka PACE Bajejer. macOS akan menolak, karena aplikasi ini belum dinotarisasi Apple. Tutup pesannya.
-3. Buka System Settings, Privacy & Security. Gulir ke bagian Security, lalu klik **Open Anyway** di samping PACE Bajejer.
+3. Buka System Settings, Privacy & Security. Gulir ke bagian Security, lalu klik **Open Anyway** di samping PACE Bajejer. Di macOS berbahasa Indonesia, namanya Pengaturan Sistem, Privasi & Keamanan, dan **Tetap Buka**.
 4. Klik **Open Anyway** sekali lagi, lalu masukkan kata sandi Mac kalau diminta.
 5. Ikuti petunjuk PACE Bajejer untuk memberi izin mengatur jendela. Tanpa izin ini, PACE Bajejer tidak bisa memindahkan jendela.
 
@@ -44,6 +44,8 @@ Langkah 2 sampai 4 hanya sekali. Panduan dengan gambar: [www.ahmadrio.my.id/inst
 | ⌃⌥P | Jeda, dan kembalikan semua jendela ke posisi semula |
 
 Semua shortcut bisa diubah di Pengaturan.
+
+**Trackpad:** geser strip dengan lima jari, atau tahan ⌃⌥ lalu geser dengan dua jari. Selama strip aktif, gestur lima jari tidak diteruskan ke macOS. Bisa dimatikan di Pengaturan, Navigasi.
 
 **Kalau jendela terasa hilang,** tekan ⌃⌥P. Kalau PACE Bajejer pernah berhenti paksa, buka lagi PACE Bajejer. Posisi asli jendela dipulihkan sebelum strip ditata lagi.
 
