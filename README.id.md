@@ -86,7 +86,7 @@ Perintah terakhir membuat skrip untuk Raycast. Tambahkan foldernya di Raycast, S
 
 ## Dukungan
 
-PACE Bajejer gratis. Kalau aplikasi ini membantu Anda, Anda bisa mendukung pengembangannya lewat [Saweria](https://saweria.co/pacedev). Donasi bersifat sukarela dan tidak membuka fitur tambahan.
+PACE Bajejer gratis. Kalau aplikasi ini membantu Anda, Anda bisa mendukung pengembangannya lewat [Saweria](https://saweria.co/pacedev) (Indonesia) atau [Ko-fi](https://ko-fi.com/pacedev) (luar negeri). Donasi bersifat sukarela dan tidak membuka fitur tambahan.
 
 ## Lisensi
 

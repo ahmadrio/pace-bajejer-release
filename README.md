@@ -86,7 +86,7 @@ The last command creates scripts for Raycast. Add the folder in Raycast under Se
 
 ## Support
 
-PACE Bajejer is free. If it helps you, you can support its development through [Saweria](https://saweria.co/pacedev). Donations are optional and do not unlock extra features.
+PACE Bajejer is free. If it helps you, you can support its development through [Saweria](https://saweria.co/pacedev) (Indonesia) or [Ko-fi](https://ko-fi.com/pacedev) (international). Donations are optional and do not unlock extra features.
 
 ## License
 
