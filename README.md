@@ -47,6 +47,8 @@ You can change every shortcut in Settings.
 
 **Trackpad:** swipe the strip with five fingers, or hold ⌃⌥ and swipe with two. While the strip is active, five-finger gestures are not passed on to macOS. You can turn this off in Settings, Navigation.
 
+**The menu bar icon** can be hidden in Settings, General. The strip and shortcuts keep working. To get back to Settings, open PACE Bajejer again from Spotlight or Finder.
+
 **If a window seems lost,** press ⌃⌥P. If PACE Bajejer was force quit, open it again. It restores the original window positions before arranging the strip.
 
 ## Links, Terminal, and Raycast
@@ -79,7 +81,7 @@ The last command creates scripts for Raycast. Add the folder in Raycast under Se
 
 ## Uninstall
 
-1. Choose Quit PACE Bajejer in the menu bar so windows return to their original positions.
+1. Click the PACE Bajejer icon in the menu bar and choose Quit, so windows return to their original positions. If the icon is hidden, open PACE Bajejer again and choose Quit PACE Bajejer on the General page.
 2. Delete PACE Bajejer from the Applications folder.
 3. If you installed the Terminal command, remove it with `sudo rm /usr/local/bin/bajejer`.
 4. To remove its settings, delete the folder `~/Library/Application Support/Deretan`.

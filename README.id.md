@@ -47,6 +47,8 @@ Semua shortcut bisa diubah di Pengaturan.
 
 **Trackpad:** geser strip dengan lima jari, atau tahan ⌃⌥ lalu geser dengan dua jari. Selama strip aktif, gestur lima jari tidak diteruskan ke macOS. Bisa dimatikan di Pengaturan, Navigasi.
 
+**Ikon di menu bar** bisa disembunyikan di Pengaturan, Umum. Strip dan shortcut tetap jalan. Untuk kembali ke Pengaturan, buka lagi PACE Bajejer dari Spotlight atau Finder.
+
 **Kalau jendela terasa hilang,** tekan ⌃⌥P. Kalau PACE Bajejer pernah berhenti paksa, buka lagi PACE Bajejer. Posisi asli jendela dipulihkan sebelum strip ditata lagi.
 
 ## Tautan, Terminal, dan Raycast
@@ -79,7 +81,7 @@ Perintah terakhir membuat skrip untuk Raycast. Tambahkan foldernya di Raycast, S
 
 ## Copot
 
-1. Pilih Keluar dari PACE Bajejer di menu bar, supaya jendela kembali ke posisi semula.
+1. Klik ikon PACE Bajejer di menu bar, lalu pilih Keluar, supaya jendela kembali ke posisi semula. Kalau ikonnya disembunyikan, buka lagi PACE Bajejer, lalu pilih Keluar dari PACE Bajejer di halaman Umum.
 2. Hapus PACE Bajejer dari folder Applications.
 3. Kalau perintah Terminal pernah dipasang, hapus dengan `sudo rm /usr/local/bin/bajejer`.
 4. Untuk menghapus setelannya, hapus folder `~/Library/Application Support/Deretan`.
