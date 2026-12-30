@@ -41,6 +41,7 @@ Langkah 2 sampai 4 hanya sekali. Panduan dengan gambar: [www.ahmadrio.my.id/inst
 | ⌃⌥F | Lebar penuh |
 | ⌃⌥] dan ⌃⌥[ | Tumpuk ke kolom kiri atau kanan |
 | ⌃⌥T | Melayang atau kembali ke strip |
+| ⌃⌥M | Ganti mode: bebas, fokus, per layar |
 | ⌃⌥P | Jeda, dan kembalikan semua jendela ke posisi semula |
 
 Semua shortcut bisa diubah di Pengaturan.

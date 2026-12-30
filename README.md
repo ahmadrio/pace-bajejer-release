@@ -41,6 +41,7 @@ You only do steps 2 to 4 once. A guide with screenshots, in Indonesian: [www.ahm
 | ⌃⌥F | Full width |
 | ⌃⌥] and ⌃⌥[ | Stack onto the left or right column |
 | ⌃⌥T | Float, or return to the strip |
+| ⌃⌥M | Switch mode: free, focus, by screen |
 | ⌃⌥P | Pause, and return every window to its original position |
 
 You can change every shortcut in Settings.
